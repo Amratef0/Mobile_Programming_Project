@@ -2,7 +2,6 @@
 
 A simple Android inventory app built with **Flutter** and a local **SQLite** relational database. It lets a store administrator manage products, categories, and suppliers, track stock levels, and see a quick summary of the inventory. No account or login is needed: the person holding the device is the administrator.
 
-Course project for *Mobile Programming*.
 
 ---
 
@@ -165,22 +164,3 @@ To reset all data, uninstall the app from the device and run it again.
 adb exec-out run-as com.example.inventory_app cat databases/inventory.db > inventory.db
 ```
 
-This works for debug builds only.
-
-## Team
-
-| Name | Responsibility |
-|---|---|
-| _Member 1_ | _e.g. Database and models_ |
-| _Member 2_ | _e.g. Product screens_ |
-| _Member 3_ | _e.g. Categories, suppliers, summary, navigation_ |
-
-Each member's contribution is visible in the Git commit history.
-
-## Screenshots
-
-_Add screenshots of the Products, Categories, Suppliers, and Summary screens here._
-
-## License
-
-_Add a license here, or remove this section if not needed._
